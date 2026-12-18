@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 
 <html lang="ar" dir="rtl">
@@ -692,13 +690,11 @@ border-radius:20px;
 
 padding:18px 10px;
 
-min-height:150px;
+min-height:140px;
 
 display:flex;
 
 flex-direction:column;
-
-align-items:center;
 
 justify-content:center;
 
@@ -706,21 +702,9 @@ gap:8px;
 
 }
 
-.note .doodle{
+.note .doodle{font-size:42px}
 
-font-size:42px;
-
-line-height:1.4;
-
-}
-
-.note p{
-
-margin:0;
-
-font-size:.95rem;
-
-}
+.note p{margin:0;font-size:.95rem}
 
 .cake-area{
 
@@ -790,6 +774,26 @@ padding:25px;
 
 .blackout.show{display:flex}
 
+.memories{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:12px;
+
+}
+
+.memory{
+
+background:#fff0f3;
+
+padding:20px;
+
+border-radius:18px;
+
+}
+
 @media(max-width:520px){
 
 .gift-grid{gap:11px}
@@ -799,6 +803,12 @@ padding:25px;
 .gift .emoji{font-size:38px}
 
 .gift strong{font-size:.92rem}
+
+}
+
+@media(min-width:700px){
+
+.memories{grid-template-columns:repeat(3,1fr)}
 
 }
 
@@ -864,7 +874,11 @@ Check out all the lovely surprises I've made just for you, my love🧡🫂
 
 <h1>Quick Quiz for you</h1>
 
-<p class="tiny">جاوب صح عشان تعرف تكمل يا روحي🙂🧡</p>
+<p class="tiny">
+
+جاوب صح عشان تعرف تكمل يا روحي🙂🧡
+
+</p>
 
 <div class="progress">
 
@@ -949,6 +963,26 @@ Check out all the lovely surprises I've made just for you, my love🧡🫂
 <strong>Little love notes</strong>
 
 <span>أشياء صغيرة بتشبه حبنا</span>
+
+</button>
+
+<button class="gift" onclick="showPage('memories')">
+
+<span class="emoji">📸✨</span>
+
+<strong>Our little memories</strong>
+
+<span>لحظاتنا الحلوة</span>
+
+</button>
+
+<button class="gift" onclick="showPage('reasons')">
+
+<span class="emoji">🧡💗</span>
+
+<strong>Reasons I love you</strong>
+
+<span>أسباب ما إلها نهاية</span>
 
 </button>
 
@@ -1170,57 +1204,137 @@ Your babe💗
 
 <h2>Little love notes ♡</h2>
 
-<p class="tiny">ست شغلات صغيرة… وكل وحدة بتحكي عنك 💗</p>
+<p class="tiny">ثمان شغلات صغيرة… وكل وحدة بتحكي عنك</p>
 
 <div class="love-notes">
 
 <div class="note">
 
-<span class="doodle">⭐️❤️⭐️</span>
+<span class="doodle">☀️🌼</span>
 
-<p>10/10… وبكل مرة بختارك إنتَ.</p>
-
-</div>
-
-<div class="note">
-
-<span class="doodle">💌🌷</span>
-
-<p>رسالة صغيرة بتقول: بحبك أكثر مما بتتخيّل.</p>
+<p>إنتَ شمسي حتى بأيامي الغيم 🧡</p>
 
 </div>
 
 <div class="note">
 
-<span class="doodle">🌙✨</span>
+<span class="doodle">🐻🫂</span>
 
-<p>I love you to the moon and back. 🌙</p>
-
-</div>
-
-<div class="note">
-
-<span class="doodle">🦋🌸🦋</span>
-
-<p>وجودك بخلّي قلبي يزهر مثل الربيع.</p>
+<p>حضنك مكاني المفضّل.</p>
 
 </div>
 
 <div class="note">
 
-<span class="doodle">💗🔄💗</span>
+<span class="doodle">🍓🎀</span>
 
-<p>I love you more… no, I love you more! ♡</p>
+<p>حلاوة أيامي إنتَ.</p>
 
 </div>
 
 <div class="note">
 
-<span class="doodle">👀💙☁️</span>
+<span class="doodle">🌙⭐</span>
 
-<p>Your eyes are my favorite view. 💙</p>
+<p>تصبح على قلبي… كل ليلة.</p>
 
 </div>
+
+<div class="note">
+
+<span class="doodle">🧸💗</span>
+
+<p>لو أختار من جديد، بختارك.</p>
+
+</div>
+
+<div class="note">
+
+<span class="doodle">🌷🦋</span>
+
+<p>معك كل إشي بصير ألطف.</p>
+
+</div>
+
+<div class="note">
+
+<span class="doodle">🍊🧡</span>
+
+<p>إنتَ البرتقالة المفضّلة بقلبي.</p>
+
+</div>
+
+<div class="note">
+
+<span class="doodle">💌♾️</span>
+
+<p>رسالة حبّي إلك ما إلها آخر.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section class="page" id="memories">
+
+<div class="modal">
+
+<button class="back" onclick="showPage('gifts')">
+
+← رجوع للهدايا
+
+</button>
+
+<h2>Our little memories 📸</h2>
+
+<p>أحلى ذكرياتي هي اللي إنتَ جزء منها.</p>
+
+<div class="memories">
+
+<div class="memory">أول مرة حكينا 💬</div>
+
+<div class="memory">أول ضحكة من القلب 😂</div>
+
+<div class="memory">كل لحظة قرب 🫂</div>
+
+</div>
+
+<p class="tiny">قريبًا بنعبّي هالمكان بصورنا وذكرياتنا ♡</p>
+
+</div>
+
+</section>
+
+<!-- REASONS -->
+
+<section class="page" id="reasons">
+
+<div class="modal">
+
+<button class="back" onclick="showPage('gifts')">
+
+← رجوع للهدايا
+
+</button>
+
+<h2>Reasons I love you ♡</h2>
+
+<p>لأنك إنتَ… بكل تفاصيلك.</p>
+
+<div class="love-notes">
+
+<div class="note">ضحكتك اللي بتعدّل يومي 🧡</div>
+
+<div class="note">قلبك وحنانك 💗</div>
+
+<div class="note">طريقتك لما تهتم فيني 🥹</div>
+
+<div class="note">لأنك أماني وراحتي 🫂</div>
 
 </div>
 
