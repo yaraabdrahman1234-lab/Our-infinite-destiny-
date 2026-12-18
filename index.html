@@ -774,26 +774,6 @@ padding:25px;
 
 .blackout.show{display:flex}
 
-.memories{
-
-display:grid;
-
-grid-template-columns:repeat(2,1fr);
-
-gap:12px;
-
-}
-
-.memory{
-
-background:#fff0f3;
-
-padding:20px;
-
-border-radius:18px;
-
-}
-
 @media(max-width:520px){
 
 .gift-grid{gap:11px}
@@ -808,7 +788,6 @@ border-radius:18px;
 
 @media(min-width:700px){
 
-.memories{grid-template-columns:repeat(3,1fr)}
 
 }
 
@@ -966,25 +945,9 @@ Check out all the lovely surprises I've made just for you, my love🧡🫂
 
 </button>
 
-<button class="gift" onclick="showPage('memories')">
 
-<span class="emoji">📸✨</span>
 
-<strong>Our little memories</strong>
 
-<span>لحظاتنا الحلوة</span>
-
-</button>
-
-<button class="gift" onclick="showPage('reasons')">
-
-<span class="emoji">🧡💗</span>
-
-<strong>Reasons I love you</strong>
-
-<span>أسباب ما إلها نهاية</span>
-
-</button>
 
 <button class="gift" onclick="showPage('miss')">
 
@@ -1112,13 +1075,13 @@ Your babe💗
 
 <div class="cake-area">
 
-<div class="candle" id="candle">🕯️</div>
+<div class="candle" id="candle" onclick="blowCandle()">🕯️</div>
 
-<div class="cake" onclick="blowCandle()">🎂</div>
+<div class="cake">🎂</div>
 
 <h2 style="font-size:1.3rem">تمنّى أمنية 🧡</h2>
 
-<p class="tiny">اضغط على الكعكة لما تكون جاهز…</p>
+<p class="tiny">اضغط على الشمعة لما تكون جاهز…</p>
 
 </div>
 
@@ -1271,70 +1234,6 @@ Your babe💗
 <p>رسالة حبّي إلك ما إلها آخر.</p>
 
 </div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- MEMORIES -->
-
-<section class="page" id="memories">
-
-<div class="modal">
-
-<button class="back" onclick="showPage('gifts')">
-
-← رجوع للهدايا
-
-</button>
-
-<h2>Our little memories 📸</h2>
-
-<p>أحلى ذكرياتي هي اللي إنتَ جزء منها.</p>
-
-<div class="memories">
-
-<div class="memory">أول مرة حكينا 💬</div>
-
-<div class="memory">أول ضحكة من القلب 😂</div>
-
-<div class="memory">كل لحظة قرب 🫂</div>
-
-</div>
-
-<p class="tiny">قريبًا بنعبّي هالمكان بصورنا وذكرياتنا ♡</p>
-
-</div>
-
-</section>
-
-<!-- REASONS -->
-
-<section class="page" id="reasons">
-
-<div class="modal">
-
-<button class="back" onclick="showPage('gifts')">
-
-← رجوع للهدايا
-
-</button>
-
-<h2>Reasons I love you ♡</h2>
-
-<p>لأنك إنتَ… بكل تفاصيلك.</p>
-
-<div class="love-notes">
-
-<div class="note">ضحكتك اللي بتعدّل يومي 🧡</div>
-
-<div class="note">قلبك وحنانك 💗</div>
-
-<div class="note">طريقتك لما تهتم فيني 🥹</div>
-
-<div class="note">لأنك أماني وراحتي 🫂</div>
 
 </div>
 
@@ -1685,19 +1584,6 @@ el.textContent+=titleText[i++];
 if(i>=titleText.length)clearInterval(typingTimer);
 
 },65);
-
-// THE CANDLE GOES OUT AFTER FIVE SECONDS
-
-setTimeout(()=>{
-
-if(document.getElementById('letter').classList.contains('active')){
-
-blowCandle();
-
-}
-
-},5000);
-
 }
 
 function blowCandle(){
